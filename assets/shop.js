@@ -35,10 +35,10 @@ const PRODUCTS=[
    colors:[{n:'Natur',hex:'#e6dccb',img:[P+'tote.jpg','assets/taschen.jpg']},{n:'Oliv',hex:'#5b5e45',img:[P+'tote.jpg','assets/taschen.jpg']},{n:'Schwarz',hex:'#1b1b1b',img:[P+'tote.jpg','assets/taschen.jpg']}],
    desc:'Eine robuste Tasche aus festem Stoff, gross genug für Qur’ān, Gebetsteppich und alles, was der Tag braucht.'},
   {id:'duftbaum',sku:'RA-DU01',name:'Rauda Duftbaum',line:'Rauda Autoduft',cat:'duft',price:6.95,
-   colors:[{n:'Weiss',hex:'#eceef1',img:[P+'duftbaum-1.jpg',P+'duftbaum-4.jpg',P+'duftbaum-2.jpg',P+'duftbaum-3.jpg']}],
-   desc:'Ein Duftbaum fürs Auto mit dem Reise-Du‘ā’ aus Riyāḍ aṣ-Ṣāliḥīn: „Subḥāna lladhī sakhkhara lanā hādhā …“. So begleitet dich das Bittgebet auf jeder Fahrt.'},
+   colors:[{n:'Floral',hex:'#8d8571',img:[P+'duftbaum-floral.jpg',P+'duftbaum-floral-rueckseite.jpg',P+'duftbaum-beide.jpg']},{n:'Modern',hex:'#c9ccd1',img:[P+'duftbaum-modern.jpg',P+'duftbaum-modern-rueckseite.jpg',P+'duftbaum-beide.jpg']}],
+   desc:'Ein Duftbaum fürs Auto in zwei Designs, Floral und Modern, mit dem Reise-Du‘ā’ aus Riyāḍ aṣ-Ṣāliḥīn: „Subḥāna lladhī sakhkhara lanā hādhā …“. So begleitet dich das Bittgebet auf jeder Fahrt.'},
   {id:'madinah-pin',sku:'RA-AC02',name:'Madinah Pin',line:'Madinah Collection',cat:'acc',price:12.95,
-   colors:[{n:'Gold',hex:'#cbb37a',img:[P+'pin-3.jpg',P+'pin-2.jpg',P+'pin-1.jpg',P+'pin-4.jpg',P+'pin-5.jpg']}],
+   colors:[{n:'Gold',hex:'#cbb37a',img:[P+'pin-madinah.jpg',P+'pin-madinah-karte.jpg',P+'pin-madinah-rueckseite.jpg',P+'pin-madinah-verschluss.jpg']}],
    desc:'Ein Anstecker aus Metall mit Emaille im Stil einer Briefmarke: die Prophetenmoschee in al-Madīnah al-Munawwarah. Mit Rauda-Prägung auf der Rückseite, geliefert auf einer Rauda-Karte.'}
 ];
 window.RAUDA={PRODUCTS,byId:id=>PRODUCTS.find(p=>p.id===id)};
