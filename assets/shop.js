@@ -33,7 +33,10 @@ const PRODUCTS=[
    desc:'Ein schlichter saudischer Thobe mit Stehkragen und verdeckter Knopfleiste. Gerader Schnitt, der über dem Knöchel endet, wie es der Sunnah entspricht.'},
   {id:'tote',sku:'RA-AC01',name:'Rauda Tote',line:'Madinah Collection',cat:'acc',price:25,
    colors:[{n:'Natur',hex:'#e6dccb',img:[P+'tote.jpg','assets/taschen.jpg']},{n:'Oliv',hex:'#5b5e45',img:[P+'tote.jpg','assets/taschen.jpg']},{n:'Schwarz',hex:'#1b1b1b',img:[P+'tote.jpg','assets/taschen.jpg']}],
-   desc:'Eine robuste Tasche aus festem Stoff, gross genug für Qur’ān, Gebetsteppich und alles, was der Tag braucht.'}
+   desc:'Eine robuste Tasche aus festem Stoff, gross genug für Qur’ān, Gebetsteppich und alles, was der Tag braucht.'},
+  {id:'duftbaum',sku:'RA-DU01',name:'Rauda Duftbaum',line:'Rauda Autoduft',cat:'duft',price:6.95,
+   colors:[{n:'Weiss',hex:'#eceef1',img:[P+'duftbaum-1.jpg',P+'duftbaum-4.jpg',P+'duftbaum-2.jpg',P+'duftbaum-3.jpg']}],
+   desc:'Ein Duftbaum fürs Auto mit dem Reise-Du‘ā’ aus Riyāḍ aṣ-Ṣāliḥīn: „Subḥāna lladhī sakhkhara lanā hādhā …“. So begleitet dich das Bittgebet auf jeder Fahrt.'}
 ];
 window.RAUDA={PRODUCTS,byId:id=>PRODUCTS.find(p=>p.id===id)};
 
