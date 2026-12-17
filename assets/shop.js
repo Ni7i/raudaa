@@ -36,7 +36,10 @@ const PRODUCTS=[
    desc:'Eine robuste Tasche aus festem Stoff, gross genug für Qur’ān, Gebetsteppich und alles, was der Tag braucht.'},
   {id:'duftbaum',sku:'RA-DU01',name:'Rauda Duftbaum',line:'Rauda Autoduft',cat:'duft',price:6.95,
    colors:[{n:'Weiss',hex:'#eceef1',img:[P+'duftbaum-1.jpg',P+'duftbaum-4.jpg',P+'duftbaum-2.jpg',P+'duftbaum-3.jpg']}],
-   desc:'Ein Duftbaum fürs Auto mit dem Reise-Du‘ā’ aus Riyāḍ aṣ-Ṣāliḥīn: „Subḥāna lladhī sakhkhara lanā hādhā …“. So begleitet dich das Bittgebet auf jeder Fahrt.'}
+   desc:'Ein Duftbaum fürs Auto mit dem Reise-Du‘ā’ aus Riyāḍ aṣ-Ṣāliḥīn: „Subḥāna lladhī sakhkhara lanā hādhā …“. So begleitet dich das Bittgebet auf jeder Fahrt.'},
+  {id:'madinah-pin',sku:'RA-AC02',name:'Madinah Pin',line:'Madinah Collection',cat:'acc',price:12.95,
+   colors:[{n:'Gold',hex:'#cbb37a',img:[P+'pin-3.jpg',P+'pin-2.jpg',P+'pin-1.jpg',P+'pin-4.jpg',P+'pin-5.jpg']}],
+   desc:'Ein Anstecker aus Metall mit Emaille im Stil einer Briefmarke: die Prophetenmoschee in al-Madīnah al-Munawwarah. Mit Rauda-Prägung auf der Rückseite, geliefert auf einer Rauda-Karte.'}
 ];
 window.RAUDA={PRODUCTS,byId:id=>PRODUCTS.find(p=>p.id===id)};
 
