@@ -4,41 +4,41 @@ const P='assets/p/';
 const ABAYA=['52','54','56','58','60'];
 const PRODUCTS=[
   {id:'abaya-classic',sku:'RA-AB01',name:'‘Abāya Classic',line:'Rauda Essentials',cat:'abaya schwestern',price:59,
-   colors:[{n:'Schwarz',hex:'#151515',img:[P+'abaya-schwarz.jpg','assets/abaya-schwarz.jpg']}],
+   colors:[{n:'Schwarz',hex:'#151515',img:[P+'abaya-schwarz.webp','assets/abaya-schwarz.webp']}],
    sizes:ABAYA,sizeNote:'Länge in Zoll, vom Schulteransatz bis zum Saum.',
    desc:'Unsere schlichteste ‘Abāya: weit geschnitten, bodenlang und aus blickdichtem Stoff. Die feine Paspel an Ärmeln und Kanten gibt ihr Ruhe und Halt, ohne aufzufallen. Ein Stück für jeden Tag, das sich still unterordnet.'},
   {id:'abaya-signature',sku:'RA-AB02',name:'‘Abāya Signature',line:'Rauda Signature',cat:'abaya schwestern',price:79,
-   colors:[{n:'Grau',hex:'#4f5563',img:[P+'abaya-weit-grau.jpg']}],
+   colors:[{n:'Grau',hex:'#4f5563',img:[P+'abaya-weit-grau.webp']}],
    sizes:ABAYA,sizeNote:'Länge in Zoll, vom Schulteransatz bis zum Saum.',
    desc:'Besonders weit und fliessend, mit viel Stoff in Ärmeln und Rücken. Die Signature wird auf Bestellung für dich gefertigt und fällt so, dass keine Kontur sichtbar bleibt.'},
   {id:'khimar-niqab',sku:'RA-KH01',name:'Khimār mit Niqāb',line:'Rauda Essentials',cat:'khimar schwestern',price:45,
-   colors:[{n:'Schwarz',hex:'#151515',img:[P+'khimar-niqab-schwarz.jpg']},{n:'Grau',hex:'#59657a',img:[P+'khimar-niqab-grau.jpg']},{n:'Oliv',hex:'#454a33',img:[P+'khimar-niqab-oliv.jpg']}],
+   colors:[{n:'Schwarz',hex:'#151515',img:[P+'khimar-niqab-schwarz.webp']},{n:'Grau',hex:'#59657a',img:[P+'khimar-niqab-grau.webp']},{n:'Oliv',hex:'#454a33',img:[P+'khimar-niqab-oliv.webp']}],
    desc:'Ein langer Khimār mit integriertem Niqāb, der Kopf, Brust und Arme weich umhüllt. Einfach überzuziehen, ohne Nadeln, und blickdicht in jeder Bewegung.'},
   {id:'khimar-schleife',sku:'RA-KH02',name:'Khimār mit Schleife',line:'Rauda Essentials',cat:'khimar schwestern',price:39,
-   colors:[{n:'Hellgrau',hex:'#d9dadc',img:[P+'khimar-schleife-hellgrau.jpg']},{n:'Khaki',hex:'#4a4a3c',img:[P+'khimar-schleife-khaki.jpg']},{n:'Weiss',hex:'#f6f4ee',img:[P+'khimar-schleife-weiss.jpg']}],
+   colors:[{n:'Hellgrau',hex:'#d9dadc',img:[P+'khimar-schleife-hellgrau.webp']},{n:'Khaki',hex:'#4a4a3c',img:[P+'khimar-schleife-khaki.webp']},{n:'Weiss',hex:'#f6f4ee',img:[P+'khimar-schleife-weiss.webp']}],
    desc:'Der Khimār mit kleiner Schleife unter dem Kinn sitzt sicher, ohne zu verrutschen. Lang geschnitten, mit weichem Fall über Schultern und Brust.'},
   {id:'khimar-classic',sku:'RA-KH03',name:'Khimār Classic',line:'Rauda Essentials',cat:'khimar schwestern',price:30,
-   colors:[{n:'Taupe',hex:'#8a7462',img:[P+'khimar-taupe.jpg','assets/khimar-taupe.jpg']}],
+   colors:[{n:'Taupe',hex:'#8a7462',img:[P+'khimar-taupe.webp','assets/khimar-taupe.webp']}],
    desc:'Der Klassiker: ein langer Khimār in warmem Taupe, der bis über die Hüfte reicht. Ruhig, weit und leicht zu kombinieren.'},
   {id:'kimono',sku:'RA-KI01',name:'Kimono',line:'Rauda Essentials',cat:'kimono schwestern',price:65,
-   colors:[{n:'Weiss',hex:'#f3f1ec',img:[P+'kimono-weiss.jpg']}],
+   colors:[{n:'Weiss',hex:'#f3f1ec',img:[P+'kimono-weiss.webp']}],
    sizes:['S/M','L/XL'],sizeNote:'Weit geschnitten. Bei Unsicherheit die kleinere Grösse wählen.',
    desc:'Ein offener, langer Kimono, der über ‘Abāya oder Kleid getragen wird. Leicht, hell und mit weiten Ärmeln.'},
   {id:'niqab',sku:'RA-NQ01',name:'Niqāb',line:'Rauda Essentials',cat:'niqab schwestern',price:19,
-   colors:[{n:'Crème',hex:'#efe8da',img:[P+'niqab-creme.jpg']}],
+   colors:[{n:'Crème',hex:'#efe8da',img:[P+'niqab-creme.webp']}],
    desc:'Ein Niqāb mit weichem Band, das am Hinterkopf gebunden wird. Atmungsaktiv und blickdicht.'},
   {id:'thobe-saudi',sku:'RA-TH01',name:'Saudischer Thobe',line:'Rauda Essentials',cat:'brueder thobe',price:59,
-   colors:[{n:'Grau',hex:'#7d8796',img:[P+'thobe-grau.jpg']}],
+   colors:[{n:'Grau',hex:'#7d8796',img:[P+'thobe-grau.webp']}],
    sizes:ABAYA,sizeNote:'Länge in Zoll, vom Schulteransatz bis zum Saum. Getragen über dem Knöchel.',
    desc:'Ein schlichter saudischer Thobe mit Stehkragen und verdeckter Knopfleiste. Gerader Schnitt, der über dem Knöchel endet, wie es der Sunnah entspricht.'},
   {id:'tote',sku:'RA-AC01',name:'Rauda Tote',line:'Madinah Collection',cat:'acc',price:25,
-   colors:[{n:'Natur',hex:'#e6dccb',img:[P+'tote.jpg','assets/taschen.jpg']},{n:'Oliv',hex:'#5b5e45',img:[P+'tote.jpg','assets/taschen.jpg']},{n:'Schwarz',hex:'#1b1b1b',img:[P+'tote.jpg','assets/taschen.jpg']}],
+   colors:[{n:'Natur',hex:'#e6dccb',img:[P+'tote.webp','assets/taschen.webp']},{n:'Oliv',hex:'#5b5e45',img:[P+'tote.webp','assets/taschen.webp']},{n:'Schwarz',hex:'#1b1b1b',img:[P+'tote.webp','assets/taschen.webp']}],
    desc:'Eine robuste Tasche aus festem Stoff, gross genug für Qur’ān, Gebetsteppich und alles, was der Tag braucht.'},
   {id:'duftbaum',sku:'RA-DU01',name:'Rauda Duftbaum',line:'Rauda Autoduft',cat:'duft',price:6.95,
-   colors:[{n:'Floral',hex:'#8d8571',img:[P+'duftbaum-floral.jpg?v=2',P+'duftbaum-floral-rueckseite.jpg?v=2']},{n:'Modern',hex:'#c9ccd1',img:[P+'duftbaum-modern.jpg?v=2',P+'duftbaum-modern-rueckseite.jpg?v=2']}],
+   colors:[{n:'Floral',hex:'#8d8571',img:[P+'duftbaum-floral.webp?v=2',P+'duftbaum-floral-rueckseite.webp?v=2']},{n:'Modern',hex:'#c9ccd1',img:[P+'duftbaum-modern.webp?v=2',P+'duftbaum-modern-rueckseite.webp?v=2']}],
    desc:'Ein Duftbaum fürs Auto in zwei Designs, Floral und Modern, mit dem Reise-Du‘ā’ aus Riyāḍ aṣ-Ṣāliḥīn: „Subḥāna lladhī sakhkhara lanā hādhā …“. So begleitet dich das Bittgebet auf jeder Fahrt.'},
   {id:'madinah-pin',sku:'RA-AC02',name:'Madinah Pin',line:'Madinah Collection',cat:'acc',price:12.95,
-   colors:[{n:'Gold',hex:'#cbb37a',img:[P+'pin-madinah.jpg?v=2',P+'pin-madinah-karte.jpg?v=2',P+'pin-madinah-rueckseite.jpg?v=2',P+'pin-madinah-verschluss.jpg?v=2']}],
+   colors:[{n:'Gold',hex:'#cbb37a',img:[P+'pin-madinah.webp?v=2',P+'pin-madinah-karte.webp?v=2',P+'pin-madinah-rueckseite.webp?v=2',P+'pin-madinah-verschluss.webp?v=2']}],
    desc:'Ein Anstecker aus Metall mit Emaille im Stil einer Briefmarke: die Prophetenmoschee in al-Madīnah al-Munawwarah. Mit Rauda-Prägung auf der Rückseite, geliefert auf einer Rauda-Karte.'}
 ];
 window.RAUDA={PRODUCTS,byId:id=>PRODUCTS.find(p=>p.id===id)};
@@ -153,7 +153,7 @@ document.querySelectorAll('[data-rail]').forEach(sec=>{
   const g=sec.dataset.rail;
   let items=PRODUCTS.filter(p=>p.cat.split(' ').includes(g)),soon=[];
   if(g==='brueder'){items=items.concat(PRODUCTS.filter(p=>p.id==='tote'));soon=['Kufi','Marokkanischer Thobe','Hose über dem Knöchel']}
-  const card=p=>`<a class="r-card" href="produkt.html?p=${p.id}"><span class="r-img"><img src="${p.colors[0].img[0]}" alt="${p.name}"></span><span class="r-meta up"><span>${p.name}</span><span>${chf(p.price)}</span></span></a>`;
+  const card=p=>`<a class="r-card" href="produkt.html?p=${p.id}"><span class="r-img"><img src="${p.colors[0].img[0]}" alt="${p.name}" loading="lazy" decoding="async"></span><span class="r-meta up"><span>${p.name}</span><span>${chf(p.price)}</span></span></a>`;
   const soonCard=n=>`<div class="r-card soon"><span class="r-img"><span class="r-soon up">Bald erhältlich</span></span><span class="r-meta up"><span>${n}</span><span>&nbsp;</span></span></div>`;
   sec.insertAdjacentHTML('beforeend',`<div class="r-track">${items.map(card).join('')}${soon.map(soonCard).join('')}</div>
   <div class="r-ctl"><button class="r-prev" aria-label="Zurück">${arr(0)}</button><span class="r-bar"><b></b></span><button class="r-next" aria-label="Weiter">${arr(1)}</button></div>`);
@@ -219,7 +219,7 @@ const gal=root.querySelector('.pdp-gal');
 function setColor(c){
   col=c;root.querySelector('.pi-cn').textContent=c.n;
   root.querySelectorAll('.pi-cols button').forEach(b=>b.classList.toggle('on',b.dataset.c===c.n));
-  gal.innerHTML=c.img.map((src,i)=>`<figure><img src="${src}" alt="${p.name} in ${c.n}${i?' – Ansicht '+(i+1):''}"${i?'':''}></figure>`).join('');
+  gal.innerHTML=c.img.map((src,i)=>`<figure><img src="${src}" alt="${p.name} in ${c.n}${i?' – Ansicht '+(i+1):''}"${i?' loading="lazy" decoding="async"':' fetchpriority="high"'}></figure>`).join('');
   history.replaceState(null,'','produkt.html?p='+p.id+'&c='+encodeURIComponent(c.n));
   dots.innerHTML=c.img.length>1?c.img.map((_,i)=>'<i'+(i?'':' class="on"')+'></i>').join(''):'';gal.scrollLeft=0;
 }
@@ -240,7 +240,7 @@ const ht=root.querySelector('.pi-heart');const syncH=()=>{const o=RAUDA.isFav(p.
 /* Empfehlungen: gleiche Gruppe zuerst */
 const grp=p.cat.split(' ')[1]||p.cat;
 const recs=PRODUCTS.filter(x=>x.id!==p.id).sort((a,b)=>(b.cat.includes(grp))-(a.cat.includes(grp))).slice(0,4);
-root.querySelector('.recs-grid').innerHTML=recs.map(r=>`<a class="rec" href="produkt.html?p=${r.id}"><span class="ph"><img src="${r.colors[0].img[0]}" alt="${r.name}"></span><span class="meta"><span>${r.name}</span><span>${chf(r.price)}</span></span></a>`).join('');
+root.querySelector('.recs-grid').innerHTML=recs.map(r=>`<a class="rec" href="produkt.html?p=${r.id}"><span class="ph"><img src="${r.colors[0].img[0]}" alt="${r.name}" loading="lazy" decoding="async"></span><span class="meta"><span>${r.name}</span><span>${chf(r.price)}</span></span></a>`).join('');
 })();
 
 /* Seiten mit dunklem Anfang: oben dunkler Hintergrund beim Überscrollen, unten weiss */

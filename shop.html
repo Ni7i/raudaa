@@ -6,8 +6,7 @@
 <title>Shop · Rauda</title>
 <meta name="description" content="Rauda · روضة. Modern, schlicht und für Muslime. In Zürich gegründet.">
 <link rel="icon" type="image/svg+xml" href="assets/fav-zeichen.svg?v=3"><link rel="icon" type="image/png" sizes="32x32" href="assets/fav-zeichen-32.png?v=3"><link rel="apple-touch-icon" href="assets/apple-touch-zeichen.png?v=1">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Fraunces:opsz,wght@9..144,400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts/fonts.css?v=1">
 <style>
 :root{--ink:#111;--grey:#7a7a7a;--tile:#f3f2ef;--line:#e7e6e2;
   --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--bh:66px;--lh:33px}
@@ -99,7 +98,7 @@ button{font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;
 .heart{position:absolute;top:14px;right:14px;z-index:2;width:28px;height:28px;display:grid;place-items:center}
 .heart svg{width:17px;height:17px;stroke:var(--ink);stroke-width:1.1;fill:none;transition:fill .2s}
 .heart.on svg{fill:var(--ink)}
-.prod .meta{padding:13px 14px 44px;text-align:center;font-size:11px;line-height:1.5;color:#1c1c1c}
+.prod .meta{padding:13px 14px 44px;text-align:center;font-size:10px;line-height:1.5;color:#1c1c1c}
 .prod h3{font:inherit;letter-spacing:inherit}
 .sws{display:flex;justify-content:center;gap:8px;margin-top:10px}
 .sws button{width:10px;height:10px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18);outline-offset:2px}
@@ -129,8 +128,8 @@ footer{position:relative;overflow:hidden;padding-top:50px}
 .f-word{container-type:inline-size;margin-top:36px}
 .fw-in{--p:28px;--hw:calc((100cqw - var(--p)) / 3.136);position:relative;height:calc(var(--hw) * .71);overflow:hidden}
 .fw-in i{position:absolute;display:block;background:#ece6da}
-.fw-in .fl{left:var(--p);top:calc(var(--hw) * .06);height:calc(var(--hw) * .78);width:calc(var(--hw) * .5095);-webkit-mask:url(assets/mask-logo.png) 0 0/100% 100% no-repeat;mask:url(assets/mask-logo.png) 0 0/100% 100% no-repeat}
-.fw-in .fs{left:calc(var(--p) + var(--hw) * .5495);top:0;height:var(--hw);width:calc(var(--hw) * 2.6259);-webkit-mask:url(assets/mask-schrift.png) 0 0/100% 100% no-repeat;mask:url(assets/mask-schrift.png) 0 0/100% 100% no-repeat}
+.fw-in .fl{left:var(--p);top:calc(var(--hw) * .06);height:calc(var(--hw) * .78);width:calc(var(--hw) * .5095)}
+.fw-in .fs{left:calc(var(--p) + var(--hw) * .5495);top:0;height:var(--hw);width:calc(var(--hw) * 2.6259)}
 .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:1180px;margin:0 auto;padding:4px 28px 0;font-size:11px;color:var(--grey);text-transform:none;letter-spacing:0}
 .legal a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 
@@ -197,13 +196,13 @@ footer{position:relative;overflow:hidden;padding-top:50px}
 }
 @media (max-width:560px){
   .up{font-size:11px}
-  .prod .meta{padding:10px 8px 32px;font-size:10px}
+  .prod .meta{padding:10px 8px 32px;font-size:9.5px}
   .heart{top:6px;right:6px}
   .f-trust{grid-template-columns:1fr;gap:34px}
   .f-mid{grid-template-columns:1fr 1fr}
 }
 </style>
-<link rel="stylesheet" href="assets/shop.css?v=20261113e">
+<link rel="stylesheet" href="assets/shop.css?v=20261221a">
 </head>
 <body>
 
@@ -284,67 +283,67 @@ footer{position:relative;overflow:hidden;padding-top:50px}
 
     <div class="grid up" id="grid">
       <article class="prod" data-id="abaya-classic" data-cat="abaya schwestern">
-        <a href="produkt.html?p=abaya-classic" class="ph"><img src="assets/p/abaya-schwarz.jpg" alt="‘Abāya Classic in Schwarz"></a>
+        <a href="produkt.html?p=abaya-classic" class="ph"><img src="assets/p/abaya-schwarz.webp" alt="‘Abāya Classic in Schwarz"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=abaya-classic">‘Abāya Classic in Schwarz</a></h3><p>59 CHF</p></div>
       </article>
       <article class="prod" data-id="abaya-signature" data-cat="abaya schwestern">
-        <a href="produkt.html?p=abaya-signature" class="ph"><img src="assets/p/abaya-weit-grau.jpg" alt="‘Abāya Signature in Grau"></a>
+        <a href="produkt.html?p=abaya-signature" class="ph"><img src="assets/p/abaya-weit-grau.webp" alt="‘Abāya Signature in Grau"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=abaya-signature">‘Abāya Signature in Grau</a></h3><p>79 CHF</p></div>
       </article>
       <article class="prod" data-id="khimar-niqab" data-cat="khimar schwestern" data-name="Khimār mit Niqāb">
-        <a href="produkt.html?p=khimar-niqab" class="ph"><img src="assets/p/khimar-niqab-schwarz.jpg" alt="Khimār mit Niqāb in Schwarz"></a>
+        <a href="produkt.html?p=khimar-niqab" class="ph"><img src="assets/p/khimar-niqab-schwarz.webp" alt="Khimār mit Niqāb in Schwarz"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=khimar-niqab">Khimār mit Niqāb in <span class="cn">Schwarz</span></a></h3><p>45 CHF</p>
           <div class="sws">
-            <button class="on" style="background:#151515" data-img="assets/p/khimar-niqab-schwarz.jpg" data-name="Schwarz" aria-label="Schwarz"></button>
-            <button style="background:#59657a" data-img="assets/p/khimar-niqab-grau.jpg" data-name="Grau" aria-label="Grau"></button>
-            <button style="background:#454a33" data-img="assets/p/khimar-niqab-oliv.jpg" data-name="Oliv" aria-label="Oliv"></button>
+            <button class="on" style="background:#151515" data-img="assets/p/khimar-niqab-schwarz.webp" data-name="Schwarz" aria-label="Schwarz"></button>
+            <button style="background:#59657a" data-img="assets/p/khimar-niqab-grau.webp" data-name="Grau" aria-label="Grau"></button>
+            <button style="background:#454a33" data-img="assets/p/khimar-niqab-oliv.webp" data-name="Oliv" aria-label="Oliv"></button>
           </div></div>
       </article>
       <article class="prod" data-id="khimar-schleife" data-cat="khimar schwestern" data-name="Khimār mit Schleife">
-        <a href="produkt.html?p=khimar-schleife" class="ph"><img src="assets/p/khimar-schleife-hellgrau.jpg" alt="Khimār mit Schleife in Hellgrau"></a>
+        <a href="produkt.html?p=khimar-schleife" class="ph"><img src="assets/p/khimar-schleife-hellgrau.webp" alt="Khimār mit Schleife in Hellgrau"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=khimar-schleife">Khimār mit Schleife in <span class="cn">Hellgrau</span></a></h3><p>39 CHF</p>
           <div class="sws">
-            <button class="on" style="background:#d9dadc" data-img="assets/p/khimar-schleife-hellgrau.jpg" data-name="Hellgrau" aria-label="Hellgrau"></button>
-            <button style="background:#4a4a3c" data-img="assets/p/khimar-schleife-khaki.jpg" data-name="Khaki" aria-label="Khaki"></button>
-            <button style="background:#f6f4ee" data-img="assets/p/khimar-schleife-weiss.jpg" data-name="Weiss" aria-label="Weiss"></button>
+            <button class="on" style="background:#d9dadc" data-img="assets/p/khimar-schleife-hellgrau.webp" data-name="Hellgrau" aria-label="Hellgrau"></button>
+            <button style="background:#4a4a3c" data-img="assets/p/khimar-schleife-khaki.webp" data-name="Khaki" aria-label="Khaki"></button>
+            <button style="background:#f6f4ee" data-img="assets/p/khimar-schleife-weiss.webp" data-name="Weiss" aria-label="Weiss"></button>
           </div></div>
       </article>
       <article class="prod" data-id="khimar-classic" data-cat="khimar schwestern">
-        <a href="produkt.html?p=khimar-classic" class="ph"><img src="assets/p/khimar-taupe.jpg" alt="Khimār Classic in Taupe"></a>
+        <a href="produkt.html?p=khimar-classic" class="ph"><img src="assets/p/khimar-taupe.webp" alt="Khimār Classic in Taupe"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=khimar-classic">Khimār Classic in Taupe</a></h3><p>30 CHF</p></div>
       </article>
       <article class="prod" data-id="kimono" data-cat="kimono schwestern">
-        <a href="produkt.html?p=kimono" class="ph"><img src="assets/p/kimono-weiss.jpg" alt="Kimono in Weiss"></a>
+        <a href="produkt.html?p=kimono" class="ph"><img src="assets/p/kimono-weiss.webp" alt="Kimono in Weiss"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=kimono">Kimono in Weiss</a></h3><p>65 CHF</p></div>
       </article>
       <article class="prod" data-id="niqab" data-cat="niqab schwestern">
-        <a href="produkt.html?p=niqab" class="ph"><img src="assets/p/niqab-creme.jpg" alt="Niqāb in Crème"></a>
+        <a href="produkt.html?p=niqab" class="ph"><img loading="lazy" decoding="async" src="assets/p/niqab-creme.webp" alt="Niqāb in Crème"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=niqab">Niqāb in Crème</a></h3><p>19 CHF</p></div>
       </article>
       <article class="prod" data-id="thobe-saudi" data-cat="brueder thobe">
-        <a href="produkt.html?p=thobe-saudi" class="ph"><img src="assets/p/thobe-grau.jpg" alt="Saudischer Thobe in Grau"></a>
+        <a href="produkt.html?p=thobe-saudi" class="ph"><img loading="lazy" decoding="async" src="assets/p/thobe-grau.webp" alt="Saudischer Thobe in Grau"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=thobe-saudi">Saudischer Thobe in Grau</a></h3><p>59 CHF</p></div>
       </article>
       <article class="prod" data-id="tote" data-cat="acc">
-        <a href="produkt.html?p=tote" class="ph"><img src="assets/p/tote.jpg" alt="Rauda Tote Bags"></a>
+        <a href="produkt.html?p=tote" class="ph"><img loading="lazy" decoding="async" src="assets/p/tote.webp" alt="Rauda Tote Bags"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=tote">Rauda Tote · 3 Farben</a></h3><p>25 CHF</p></div>
       </article>
       <article class="prod" data-id="duftbaum" data-cat="duft">
-        <a href="produkt.html?p=duftbaum" class="ph"><img src="assets/p/duftbaum-floral.jpg?v=2" alt="Rauda Duftbaum mit Reise-Du‘ā’"></a>
+        <a href="produkt.html?p=duftbaum" class="ph"><img loading="lazy" decoding="async" src="assets/p/duftbaum-floral.webp?v=2" alt="Rauda Duftbaum mit Reise-Du‘ā’"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=duftbaum">Rauda Duftbaum · 2 Designs</a></h3><p>6.95 CHF</p></div>
       </article>
       <article class="prod" data-id="madinah-pin" data-cat="acc">
-        <a href="produkt.html?p=madinah-pin" class="ph"><img src="assets/p/pin-madinah.jpg?v=2" alt="Madinah Pin mit der Prophetenmoschee"></a>
+        <a href="produkt.html?p=madinah-pin" class="ph"><img loading="lazy" decoding="async" src="assets/p/pin-madinah.webp?v=2" alt="Madinah Pin mit der Prophetenmoschee"></a>
         <button class="heart" aria-label="Merken"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20z"/></svg></button>
         <div class="meta"><h3><a href="produkt.html?p=madinah-pin">Madinah Pin</a></h3><p>12.95 CHF</p></div>
       </article>
@@ -395,7 +394,7 @@ const prods=[...document.querySelectorAll('.prod')],tabs=[...document.querySelec
 const titles={all:'Kollektion',schwestern:'Frauen',abaya:'‘Abāyāt',khimar:'Khumur',niqab:'Niqāb',kimono:'Kimonos',brueder:'Männer',thobe:'Thobes',kufi:'Kufis',duft:'Autodüfte',acc:'Accessoires'};
 function show(cat){
   let n=0;
-  prods.forEach(p=>{const ok=cat==='all'||p.dataset.cat.split(' ').includes(cat);p.hidden=!ok;if(ok)n++});
+  prods.forEach(p=>{const ok=cat==='all'||p.dataset.cat.split(' ').includes(cat);p.hidden=!ok;if(ok){n++;if(n<=6){const i=p.querySelector('.ph img');if(i)i.loading='eager'}}});
   document.getElementById('count').textContent=n;
   document.getElementById('empty').hidden=n>0;
   document.getElementById('plpTitle').textContent=titles[cat]||'Kollektion';
@@ -414,6 +413,6 @@ document.querySelectorAll('.sws button').forEach(b=>b.addEventListener('click',(
 }));
 
 </script>
-<script src="assets/shop.js?v=20261217d"></script>
+<script src="assets/shop.js?v=20261221a"></script>
 </body>
 </html>

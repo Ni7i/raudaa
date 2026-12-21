@@ -6,8 +6,8 @@
 <title>Rauda</title>
 <meta name="description" content="Rauda · روضة. Modern, schlicht und für Muslime. In Zürich gegründet.">
 <link rel="icon" type="image/svg+xml" href="assets/fav-zeichen.svg?v=3"><link rel="icon" type="image/png" sizes="32x32" href="assets/fav-zeichen-32.png?v=3"><link rel="apple-touch-icon" href="assets/apple-touch-zeichen.png?v=1">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Marcellus&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@1,300;1,400&family=Fraunces:opsz,wght@9..144,400..600&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/pinyon-script-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/marcellus-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/fonts/fonts.css?v=1">
+<link rel="preload" as="image" href="assets/hero/poster-d.webp?v=1" media="(min-width:701px)" fetchpriority="high"><link rel="preload" as="image" href="assets/hero/poster-m.webp?v=1" media="(max-width:700px)" fetchpriority="high">
 <style>
 :root{--ink:#111;--grey:#7a7a7a;--tile:#f3f2ef;--line:#e7e6e2;
   --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;--bh:66px;--lh:33px}
@@ -53,7 +53,8 @@ button{font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;
 .icons a:hover,.burger:hover{opacity:.55}
 
 /* ── Intro ── */
-.intro{position:relative;isolation:isolate;height:100vh;height:100svh;background:#0b0b0b;overflow:hidden}
+.intro{position:relative;isolation:isolate;height:100vh;height:100svh;background:#0b0b0b url(assets/hero/poster-d.webp?v=1) 50% 50%/cover no-repeat;overflow:hidden}
+@media (max-width:700px){.intro{background-image:url(assets/hero/poster-m.webp?v=1)}}
 .intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .7s ease;will-change:transform,opacity}
 @keyframes kb{from{transform:scale(1.035)}to{transform:scale(1)}}
 .reel-bars{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);z-index:2;display:flex;gap:5px;width:min(120px,30vw);opacity:.55}
@@ -95,7 +96,7 @@ button{font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;
 .sp.full:hover .btn{background:#fff;border-color:#fff;color:var(--ink)}
 .pick{color:#fff;background:#141414}
 .pick{margin:72px 0 0}
-.pick img{aspect-ratio:3/2;height:auto;object-position:50% 30%}
+.pick img{aspect-ratio:21/8;height:auto;object-position:50% 40%}
 .pick::after{content:"";position:absolute;inset:auto 0 0;height:60%;background:linear-gradient(transparent,rgba(0,0,0,.5));pointer-events:none}
 .pick .cta{z-index:1}
 .pick:hover .btn{background:#fff;color:var(--ink);border-color:#fff}
@@ -138,8 +139,8 @@ footer{position:relative;overflow:hidden;padding-top:50px}
 .f-word{container-type:inline-size;margin-top:36px}
 .fw-in{--p:28px;--hw:calc((100cqw - var(--p)) / 3.136);position:relative;height:calc(var(--hw) * .71);overflow:hidden}
 .fw-in i{position:absolute;display:block;background:#ece6da}
-.fw-in .fl{left:var(--p);top:calc(var(--hw) * .06);height:calc(var(--hw) * .78);width:calc(var(--hw) * .5095);-webkit-mask:url(assets/mask-logo.png) 0 0/100% 100% no-repeat;mask:url(assets/mask-logo.png) 0 0/100% 100% no-repeat}
-.fw-in .fs{left:calc(var(--p) + var(--hw) * .5495);top:0;height:var(--hw);width:calc(var(--hw) * 2.6259);-webkit-mask:url(assets/mask-schrift.png) 0 0/100% 100% no-repeat;mask:url(assets/mask-schrift.png) 0 0/100% 100% no-repeat}
+.fw-in .fl{left:var(--p);top:calc(var(--hw) * .06);height:calc(var(--hw) * .78);width:calc(var(--hw) * .5095)}
+.fw-in .fs{left:calc(var(--p) + var(--hw) * .5495);top:0;height:var(--hw);width:calc(var(--hw) * 2.6259)}
 .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;max-width:1180px;margin:0 auto;padding:4px 28px 0;font-size:11px;color:var(--grey);text-transform:none;letter-spacing:0}
 .legal a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 
@@ -198,7 +199,7 @@ footer{position:relative;overflow:hidden;padding-top:50px}
   .up{font-size:11px}
   .split{grid-template-columns:1fr}
   .pick{margin:48px 0 0}
-  .pick img{aspect-ratio:3/4}
+  .pick img{aspect-ratio:4/5}
   .sp img{top:3%;height:72%}
   .ins-grid{grid-template-columns:1fr;gap:44px}
   .ins h3{margin-top:22px}.ins .more{margin-top:12px}
@@ -206,7 +207,7 @@ footer{position:relative;overflow:hidden;padding-top:50px}
   .f-mid{grid-template-columns:1fr 1fr}
 }
 </style>
-<link rel="stylesheet" href="assets/shop.css?v=20261113e">
+<link rel="stylesheet" href="assets/shop.css?v=20261221a">
 </head>
 <body>
 
@@ -267,7 +268,7 @@ footer{position:relative;overflow:hidden;padding-top:50px}
 <div id="page">
 <section class="intro" aria-label="Rauda">
   <video class="hv" muted autoplay playsinline preload="auto" aria-hidden="true"></video>
-  <video class="hv" muted playsinline preload="auto" aria-hidden="true" style="opacity:0"></video>
+  <video class="hv" muted playsinline preload="none" aria-hidden="true" style="opacity:0"></video>
   <div class="mark"><h1 class="m-slogan" aria-label="Ein Ort für uns"><span class="sl-s" aria-hidden="true">Ein Ort</span><span class="sl-c" aria-hidden="true">für uns</span></h1></div>
   <div class="reel-bars" aria-hidden="true"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div>
 </section>
@@ -279,19 +280,19 @@ footer{position:relative;overflow:hidden;padding-top:50px}
 
   <section class="split" aria-label="Frauen und Männer">
     <a class="sp full" href="shop.html?cat=schwestern">
-      <img src="assets/home/frauen-puppe.jpg?v=2" alt="Schwarzer Khimār mit Niqāb auf einer Puppe vor rosa Wand mit Kirschblüten">
+      <img loading="lazy" decoding="async" src="assets/home/frauen-puppe.webp?v=2" alt="Schwarzer Khimār mit Niqāb auf einer Puppe vor rosa Wand mit Kirschblüten">
       <div class="cta"><div class="cta-in"><span class="cta-t">Frauen</span><span class="btn">Entdecken</span></div></div>
     </a>
     <a class="sp full" href="shop.html?cat=brueder">
-      <img src="assets/home/maenner-puppe.jpg?v=2" alt="Schwarzer Thobe mit Kufi auf einer Puppe vor dunkelblauer Wand">
+      <img loading="lazy" decoding="async" src="assets/home/maenner-puppe.webp?v=2" alt="Schwarzer Thobe mit Kufi auf einer Puppe vor dunkelblauer Wand">
       <div class="cta"><div class="cta-in"><span class="cta-t">Männer</span><span class="btn">Entdecken</span></div></div>
     </a>
   </section>
 
   <a class="pick" href="shop.html?cat=acc" aria-label="Ausgewähltes entdecken">
     <picture>
-      <source media="(max-width:700px)" srcset="assets/home/ausgewaehlt-hoch.jpg">
-      <img src="assets/home/ausgewaehlt.jpg" alt="Kuppel mit farbigen Fenstern und Kronleuchter in einer Moschee">
+      <source media="(max-width:700px)" srcset="assets/home/ausgewaehlt-hoch.webp">
+      <img loading="lazy" decoding="async" src="assets/home/ausgewaehlt.webp" alt="Kuppel mit farbigen Fenstern und Kronleuchter in einer Moschee">
     </picture>
     <div class="cta"><div class="cta-in"><span class="cta-t">Ausgewähltes<span class="cta-s">Tote Bags, Autodüfte und die Madinah Collection</span></span><span class="btn">Entdecken</span></div></div>
   </a>
@@ -305,14 +306,14 @@ footer{position:relative;overflow:hidden;padding-top:50px}
     <h2 id="inspoT">Die Rauda-Linien</h2>
     <p class="lead">Drei Linien, ein Anspruch: weit, blickdicht und mit Sorgfalt für dich ausgewählt.</p>
     <div class="ins-grid">
-      <article class="ins"><a class="ph" href="shop.html?cat=schwestern"><img src="assets/home/linie-essentials.jpg" alt="Khimār in Taupe in einem hellen Innenhof"></a><h3>Rauda Essentials</h3><p>Schlichte Basismodelle für jeden Tag, sofort verfügbar.</p><a class="more" href="shop.html?cat=schwestern">Essentials entdecken</a></article>
-      <article class="ins"><a class="ph" href="shop.html?cat=khimar"><img src="assets/home/linie-signature.jpg" alt="Khimār in Oliv, Nahaufnahme des Stoffs"></a><h3>Rauda Signature</h3><p>Besondere Stoffe und Details, auf Bestellung für dich gefertigt.</p><a class="more" href="shop.html?cat=khimar">Signature entdecken</a></article>
-      <article class="ins"><a class="ph" href="shop.html?cat=acc"><img src="assets/home/linie-madinah.jpg" alt="Beleuchtetes Minarett in Madinah mit Vögeln im Abendhimmel"></a><h3>Madinah Collection</h3><p>Pins, Lesezeichen und kleine Erinnerungen an die Stadt des Propheten ﷺ.</p><a class="more" href="shop.html?cat=acc">Zur Collection</a></article>
+      <article class="ins"><a class="ph" href="shop.html?cat=schwestern"><img loading="lazy" decoding="async" src="assets/home/linie-essentials.webp" alt="Khimār in Taupe in einem hellen Innenhof"></a><h3>Rauda Essentials</h3><p>Schlichte Basismodelle für jeden Tag, sofort verfügbar.</p><a class="more" href="shop.html?cat=schwestern">Essentials entdecken</a></article>
+      <article class="ins"><a class="ph" href="shop.html?cat=khimar"><img loading="lazy" decoding="async" src="assets/home/linie-signature.webp" alt="Khimār in Oliv, Nahaufnahme des Stoffs"></a><h3>Rauda Signature</h3><p>Besondere Stoffe und Details, auf Bestellung für dich gefertigt.</p><a class="more" href="shop.html?cat=khimar">Signature entdecken</a></article>
+      <article class="ins"><a class="ph" href="shop.html?cat=acc"><img loading="lazy" decoding="async" src="assets/home/linie-madinah.webp" alt="Beleuchtetes Minarett in Madinah mit Vögeln im Abendhimmel"></a><h3>Madinah Collection</h3><p>Pins, Lesezeichen und kleine Erinnerungen an die Stadt des Propheten ﷺ.</p><a class="more" href="shop.html?cat=acc">Zur Collection</a></article>
     </div>
   </section>
 
   <section class="story-block" aria-labelledby="storyT">
-    <video muted loop playsinline preload="auto" poster="assets/natur/masjid-poster.jpg" aria-hidden="true"></video>
+    <video muted loop playsinline preload="none" poster="assets/natur/masjid-poster.webp" aria-hidden="true"></video>
     <h2 id="storyT">Unsere Geschichte</h2>
     <p>Jahrelang haben wir nach Kleidung gesucht, die wirklich bedeckt, und nur Kompromisse gefunden. Also haben wir den Ort gebaut, den wir selbst gesucht haben.</p>
     <a href="geschichte.html"><span aria-hidden="true">+</span> Weiterlesen</a>
@@ -347,7 +348,7 @@ const mobile=matchMedia('(max-width:700px)').matches;
 const q=mobile?'720':'1080';
 const H='assets/hero/';
 const LEN={d4:14,m2:14};
-const clips=(mobile?['m1','m2','m3']:['d1','d3','d4']).map(n=>({src:H+n+'.mp4',start:0,dur:(LEN[n]||11)-.7,light:!/^(d2|m5)$/.test(n)}));
+const clips=(mobile?['m1','m2','m3']:['d1','d3','d4']).map(n=>({src:H+n+'.mp4?v=2',start:0,dur:(LEN[n]||11)-.7,light:!/^(d2|m5)$/.test(n)}));
 document.querySelector('.reel-bars').innerHTML=clips.map(()=>'<i><b></b></i>').join('');
 const vids=[...document.querySelectorAll('.intro .hv')];
 const bars=[...document.querySelectorAll('.reel-bars b')];
@@ -366,7 +367,7 @@ async function startClip(i,v){
   v.play().catch(()=>{});zoom(v,c.dur);fillBar(i,c.dur);document.querySelector('.intro').classList.toggle('light',!!c.light);
   v.style.zIndex=0;v.style.opacity=1;
   const old=vids[1-vids.indexOf(v)];old.style.zIndex=-1;
-  setTimeout(()=>{old.style.opacity=0;old.pause();prep(old,clips[(i+1)%clips.length])},FADE*1000+80);
+  setTimeout(()=>{old.style.opacity=0;old.pause();setTimeout(()=>prep(old,clips[(i+1)%clips.length]),2500)},FADE*1000+80);
   act=vids.indexOf(v);idx=i;switching=false;
 }
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){
@@ -410,9 +411,8 @@ addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
 
 /* Geschichte: Moschee-Video lädt sofort, spielt wenn sichtbar */
 const sv=story.querySelector('video');
-sv.src='assets/natur/masjid-'+q+'.mp4';sv.load();
-new IntersectionObserver(([e])=>{if(e.isIntersecting)sv.play().catch(()=>{});else sv.pause()}).observe(story);
+new IntersectionObserver(([e])=>{if(e.isIntersecting){if(!sv.src)sv.src='assets/natur/masjid-bg.mp4?v=1';sv.play().catch(()=>{})}else if(sv.src)sv.pause()},{rootMargin:'500px 0px'}).observe(story);
 </script>
-<script src="assets/shop.js?v=20261217d"></script>
+<script src="assets/shop.js?v=20261221a"></script>
 </body>
 </html>
